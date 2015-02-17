@@ -9,18 +9,19 @@ You can launch spam filter configuration from accounts list or from message list
 
 from this activity you can add rule by presing menu button or delete rule by longclick on rule.
 
-![add rule](http://hsto.org/files/019/4de/55e/0194de55e1cf495599af622d2defc4bc.png)
-![delete rule](http://hsto.org/files/6d3/2e9/c01/6d32e9c010074f2381622b6df5ff95fc.png)
+![add rule](http://habrastorage.org/files/8da/70f/361/8da70f3619a1455f8b8b902bfba6345d.png)
+![delete rule](http://habrastorage.org/files/d6c/823/3a7/d6c8233a7e8042978edcf0d815f16612.png)
+
+you can launch rule edit from existing mail from context menu
+![rule from source](http://habrastorage.org/files/2bc/659/0e8/2bc6590e8cc44c8f9a94ec6163dea2d9.png)
 
 rule match mail by 2 fields from and subject. you can fill one or both fields.
 you can use regular expression.
 
-![](http://hsto.org/files/775/c40/4c5/775c404c5c32413caf398b2f546521e9.png)
-![](http://hsto.org/files/220/67f/7fe/22067f7fe47047d5a0fdeb676a58f677.png)
 
 hide checkbox disallow notification for matched mail.
 delete checkbox disallow notification and delete matched mail.
 
-you can create rule from existing mail by context menu.
-
 you can apply current rule for all received messages
+
+http://habrastorage.org/files/725/b63/b58/725b63b58f434a04bd5478e0ec2c6738.png
