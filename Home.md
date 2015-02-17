@@ -13,6 +13,7 @@ from this activity you can add rule by presing menu button or delete rule by lon
 ![delete rule](http://habrastorage.org/files/d6c/823/3a7/d6c8233a7e8042978edcf0d815f16612.png)
 
 you can launch rule edit from existing mail from context menu
+
 ![rule from source](http://habrastorage.org/files/2bc/659/0e8/2bc6590e8cc44c8f9a94ec6163dea2d9.png)
 
 rule match mail by 2 fields from and subject. you can fill one or both fields.
@@ -24,4 +25,4 @@ delete checkbox disallow notification and delete matched mail.
 
 you can apply current rule for all received messages
 
-http://habrastorage.org/files/725/b63/b58/725b63b58f434a04bd5478e0ec2c6738.png
+![apply rule](http://habrastorage.org/files/725/b63/b58/725b63b58f434a04bd5478e0ec2c6738.png)
