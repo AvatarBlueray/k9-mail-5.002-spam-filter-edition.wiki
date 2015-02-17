@@ -5,7 +5,7 @@ spam filter edition based on version 5.002 .
 
 You can launch spam filter configuration from accounts list or from message list by pressing menu button.
 
-![launch configure spam filter edition](http://hsto.org/files/79f/afd/50c/79fafd50c3754253a9f7a6298378c7d0.png)
+![launch configure spam filter edition](http://habrastorage.org/files/4b0/cd2/32b/4b0cd232b8c54794b9f7706ce5565920.png)
 
 from this activity you can add rule by presing menu button or delete rule by longclick on rule.
 
