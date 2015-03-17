@@ -1,7 +1,7 @@
-# Welcome to the k9-mail-5.002-spam-filter-edition wiki!
+# Welcome to the k9-mail-5.004-spam-filter-edition wiki!
 
 
-spam filter edition based on version 5.002 .
+spam filter edition based on version 5.004 .
 
 You can launch spam filter configuration from accounts list or from message list by pressing menu button.
 
@@ -16,7 +16,7 @@ you can launch rule edit from existing mail from context menu
 
 ![rule from source](http://habrastorage.org/files/2bc/659/0e8/2bc6590e8cc44c8f9a94ec6163dea2d9.png)
 
-rule match mail by 2 fields from and subject. you can fill one or both fields.
+rule match mail by 2 fields: from and subject. you can fill one or both fields.
 you can use regular expression.
 
 
