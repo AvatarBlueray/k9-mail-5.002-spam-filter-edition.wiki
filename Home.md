@@ -26,3 +26,6 @@ delete checkbox disallow notification and delete matched mail.
 you can apply current rule for all received messages
 
 ![apply rule](http://habrastorage.org/files/725/b63/b58/725b63b58f434a04bd5478e0ec2c6738.png)
+
+multiply file chouser
+![multiply file chouser](https://habrastorage.org/files/1d5/bc1/63c/1d5bc163cb89475b991bfde0ac185c2d.png)
