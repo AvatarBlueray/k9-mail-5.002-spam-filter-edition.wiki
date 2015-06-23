@@ -28,4 +28,5 @@ you can apply current rule for all received messages
 ![apply rule](http://habrastorage.org/files/725/b63/b58/725b63b58f434a04bd5478e0ec2c6738.png)
 
 multiply file chouser
+
 ![multiply file chouser](https://habrastorage.org/files/81b/0ed/cea/81b0edcea5a44824ae255343e16307c4.png)
